@@ -1,7 +1,7 @@
 ## Competitions
 
 <div class="competition-list">
-  <a class="competition-item competition-winner" href="{{ '/assets/files/certificate/docsem-emnlp-2026.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" title="View certificate PDF (opens in a new tab)">
+  <a class="competition-item competition-winner" href="{{ '/assets/files/certificate/docsem-emnlp-2026.pdf' | relative_url }}?v=20261115" target="_blank" rel="noopener noreferrer" title="View certificate PDF (opens in a new tab)">
     <div class="competition-rank" title="Winner" aria-label="Winner">🥇</div>
     <div class="competition-detail">
       <div class="competition-title">DOCSEM Challenge</div>
