@@ -1,60 +1,21 @@
-<div class="site-cat" data-site-cat hidden>
-  <div class="site-cat-companion" data-cat-companion>
-    <span class="site-cat-speech" data-cat-speech role="status" aria-live="polite"></span>
-    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
-      <defs>
-        <clipPath id="site-cat-silhouette">
-          <path d="M53 81L78 48Q80 21 87 20Q94 17 113 36H162Q182 15 188 21Q198 24 196 47L218 80Q225 90 216 91L210 86L220 102Q222 109 214 108L208 101Q216 115 209 117L200 118Q212 143 209 154Q208 169 194 164L194 192Q192 209 178 204L164 195L116 195Q99 210 93 204Q86 202 88 192Q70 198 53 195Q44 194 48 188Q43 185 46 179Q53 177 64 174Q48 170 52 164Q54 158 60 162L70 166Q65 159 69 145L78 120Q58 122 61 114L64 105Q53 111 52 102L60 89Q50 89 53 81Z"/>
-        </clipPath>
-        <image id="site-cat-art" width="230" height="234" href="{{ '/assets/img/site-cat-yuexin.png' | relative_url }}" clip-path="url(#site-cat-silhouette)"/>
-      </defs>
-    </svg>
-    <button class="site-cat-hide" type="button" data-cat-hide aria-label="Hide 月薪的点子" title="Hide 月薪的点子">×</button>
-    <button class="site-cat-pet" type="button" data-cat-pet aria-label="Pet 月薪的点子" title="Pet 月薪的点子">
-      <svg class="site-cat-drawing site-cat-awake" viewBox="0 0 140 150" aria-hidden="true" focusable="false">
-        <g class="site-cat-pose">
-          <use href="#site-cat-art" transform="translate(2 17) scale(.57)"/>
-        </g>
-        <path class="site-cat-heart" d="M114 40C103 32 109 23 115 28C122 20 131 31 114 40Z" fill="#DB8787"/>
-      </svg>
-      <svg class="site-cat-drawing site-cat-boxed" viewBox="0 0 140 150" aria-hidden="true" focusable="false">
-        <path d="M25 104L43 87H101L116 104V132H25Z" fill="#B98656" stroke="#7E573B" stroke-width="2.4" stroke-linejoin="round"/>
-        <path d="M27 104L43 93H100L114 104L107 115H32Z" fill="#79563D"/>
-        <g class="site-cat-box-peek">
-          <use href="#site-cat-art" transform="translate(15 44) scale(.43)"/>
-        </g>
-        <path d="M26 107H114L110 136Q70 142 30 136Z" fill="#DCAA72" stroke="#7E573B" stroke-width="2.5" stroke-linejoin="round"/>
-        <path d="M26 107L14 98L38 94L49 107M93 107L102 94L126 99L114 107" fill="#EFC795" stroke="#7E573B" stroke-width="2.3" stroke-linejoin="round"/>
-        <path d="M70 108V138" stroke="#B98656" stroke-width="2"/>
-      </svg>
-      <svg class="site-cat-drawing site-cat-sleeping" viewBox="0 0 140 150" aria-hidden="true" focusable="false">
-        <g class="site-cat-breathing">
-          <use href="#site-cat-art" transform="translate(3 28) rotate(-17 65 54) scale(.55)"/>
-        </g>
-        <g class="site-cat-zzz" fill="none" stroke="#B38561" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M81 58H89L81 66H89"/>
-          <path d="M98 41H109L98 52H109"/>
-        </g>
-      </svg>
-      <span class="site-cat-name" lang="zh-Hans">月薪的点子</span>
-    </button>
-    <svg class="site-cat-toy" viewBox="0 0 48 64" width="36" height="48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-      <path d="M43 4L25 22" stroke="#917359" stroke-width="3.5" stroke-linecap="round"/>
-      <path d="M25 22C7 23 31 30 21 39" stroke="#AA9890" stroke-width="1.5" stroke-linecap="round"/>
-      <path d="M21 38C6 36 8 51 19 59C29 49 35 37 21 38Z" fill="#D98D96"/>
-      <path d="M21 39L19 56M19 48L13 45M20 46L27 42" stroke="#F8D5D6" stroke-width="1.4" stroke-linecap="round"/>
-    </svg>
-  </div>
-  <button class="site-cat-show" type="button" data-cat-show aria-label="Show 月薪的点子" title="Show 月薪的点子" hidden>
-    <svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false">
-      <ellipse cx="7" cy="13" rx="3" ry="4" transform="rotate(-25 7 13)"/>
-      <ellipse cx="13" cy="8" rx="3" ry="4"/>
-      <ellipse cx="21" cy="8" rx="3" ry="4"/>
-      <ellipse cx="27" cy="14" rx="3" ry="4" transform="rotate(25 27 14)"/>
-      <path d="M8 24C8 20 12 15 17 15S26 20 26 24C26 30 20 26 17 26S8 30 8 24Z"/>
-    </svg>
-  </button>
-</div>
+<svg class="site-cat" viewBox="0 0 140 150" width="112" height="120" aria-hidden="true" focusable="false">
+  <defs>
+    <clipPath id="site-cat-sweating-outline">
+      <path d="M53 81L78 48Q80 21 87 20Q94 17 113 36H162Q182 15 188 21Q198 24 196 47L218 80Q225 90 216 91L210 86L220 102Q222 109 214 108L208 101Q216 115 209 117L200 118Q212 143 209 154Q208 169 194 164L194 192Q192 209 178 204L164 195L116 195Q99 210 93 204Q86 202 88 192Q70 198 53 195Q44 194 48 188Q43 185 46 179Q53 177 64 174Q48 170 52 164Q54 158 60 162L70 166Q65 159 69 145L78 120Q58 122 61 114L64 105Q53 111 52 102L60 89Q50 89 53 81Z"/>
+    </clipPath>
+    <clipPath id="site-cat-reveal-outline">
+      <path d="M60 108L86 78Q88 49 96 49Q105 48 119 66H174Q189 49 196 52Q205 54 204 82L227 116Q231 125 222 123L217 117L226 134Q229 144 220 141L211 130Q223 149 216 153L199 154L199 225Q198 238 185 233L170 224H121Q104 239 98 233Q94 232 95 221Q75 227 61 225Q53 224 56 217L59 214Q48 212 53 206Q56 201 66 205Q72 206 78 203L62 199Q55 195 62 192Q66 190 77 196Q72 189 76 175L86 150Q66 151 68 145L72 133Q59 137 61 128L66 119Q55 116 60 108Z"/>
+    </clipPath>
+  </defs>
+  <g class="site-cat-frame site-cat-frame-sweating">
+    <image width="230" height="234" href="{{ '/assets/img/site-cat-yuexin.png' | relative_url }}"
+      transform="translate(2 17) scale(.57)" clip-path="url(#site-cat-sweating-outline)"/>
+  </g>
+  <g class="site-cat-frame site-cat-frame-reveal">
+    <image width="240" height="258" href="{{ '/assets/img/site-cat-yuexin-reveal.png' | relative_url }}"
+      transform="translate(-2 0) scale(.57)" clip-path="url(#site-cat-reveal-outline)"/>
+  </g>
+</svg>
 <button class="cat-back-to-top" type="button" data-cat-top aria-label="Back to top" title="Back to top" hidden>
   <svg viewBox="0 0 40 40" width="27" height="27" fill="currentColor" aria-hidden="true" focusable="false">
     <ellipse cx="8" cy="17" rx="3" ry="4" transform="rotate(-25 8 17)"/>

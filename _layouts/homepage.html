@@ -34,7 +34,7 @@
     <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
     {% endif %}
 
-    <link rel="stylesheet" href="{{ '/assets/css/site-cat.css' | relative_url }}?v=5">
+    <link rel="stylesheet" href="{{ '/assets/css/site-cat.css' | relative_url }}?v=6">
   </head>
   <body>
     <div class="wrapper">
@@ -87,7 +87,7 @@
         </div>
         <br>
 
-        <div class="site-cat-home" data-cat-home></div>
+        <div data-cat-home></div>
 
       </header>
       <section>
@@ -106,7 +106,7 @@
       </footer>
     </div>
     {% include site-cat.html %}
-    <script src="{{ '/assets/js/site-cat.js' | relative_url }}?v=5" defer></script>
+    <script src="{{ '/assets/js/site-cat.js' | relative_url }}?v=6" defer></script>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     {% if site.google_analytics %}
     <script>
