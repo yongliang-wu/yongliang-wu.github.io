@@ -6,6 +6,7 @@
 
   var companion = cat.querySelector('[data-cat-companion]');
   var pet = cat.querySelector('[data-cat-pet]');
+  var name = cat.querySelector('.site-cat-name').textContent;
   var hide = cat.querySelector('[data-cat-hide]');
   var show = cat.querySelector('[data-cat-show]');
   var speech = cat.querySelector('[data-cat-speech]');
@@ -31,9 +32,9 @@
   var storageKey = 'homepage-cat-hidden';
 
   function updatePetLabel() {
-    var label = cat.classList.contains('is-sleeping') ? 'Wake the cat' :
+    var label = cat.classList.contains('is-sleeping') ? 'Wake ' + name :
       (cat.classList.contains('is-in-box') || cat.classList.contains('is-entering-box')) ?
-        'Bring the cat out of the box' : 'Pet the cat';
+        'Bring ' + name + ' out of the box' : 'Pet ' + name;
     pet.setAttribute('aria-label', label);
     pet.title = label;
   }
@@ -44,8 +45,7 @@
     clearTimeout(reachTimer);
     clearTimeout(toyLeaveTimer);
     cat.classList.remove('is-tracking', 'is-reaching');
-    ['--cat-look-x', '--cat-look-y', '--cat-look-angle', '--cat-eye-x', '--cat-eye-y',
-      '--cat-paw-side', '--cat-toy-x', '--cat-toy-y'].forEach(function (property) {
+    ['--cat-look-x', '--cat-look-y', '--cat-look-angle', '--cat-toy-x', '--cat-toy-y'].forEach(function (property) {
       cat.style.removeProperty(property);
     });
   }
@@ -192,9 +192,6 @@
     cat.style.setProperty('--cat-look-x', clamp(dx / 35, -3, 3) + 'px');
     cat.style.setProperty('--cat-look-y', clamp(dy / 45, -2, 2) + 'px');
     cat.style.setProperty('--cat-look-angle', clamp(dx / 15, -7, 7) + 'deg');
-    cat.style.setProperty('--cat-eye-x', clamp(dx / 50, -1.5, 1.5) + 'px');
-    cat.style.setProperty('--cat-eye-y', clamp(dy / 60, -1, 1) + 'px');
-    cat.style.setProperty('--cat-paw-side', dx < 0 ? '-1' : '1');
     cat.style.setProperty('--cat-toy-x', clamp(pointerX - rect.left - 18,
       Math.max(-80, 8 - rect.left), Math.min(rect.width + 28, window.innerWidth - rect.left - 44)) + 'px');
     cat.style.setProperty('--cat-toy-y', clamp(pointerY - rect.top - 20,
