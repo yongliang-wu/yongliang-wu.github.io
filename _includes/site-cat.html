@@ -1,21 +1,7 @@
-<svg class="site-cat" viewBox="0 0 140 150" width="112" height="120" aria-hidden="true" focusable="false">
-  <defs>
-    <clipPath id="site-cat-sweating-outline">
-      <path d="M53 81L78 48Q80 21 87 20Q94 17 113 36H162Q182 15 188 21Q198 24 196 47L218 80Q225 90 216 91L210 86L220 102Q222 109 214 108L208 101Q216 115 209 117L200 118Q212 143 209 154Q208 169 194 164L194 192Q192 209 178 204L164 195L116 195Q99 210 93 204Q86 202 88 192Q70 198 53 195Q44 194 48 188Q43 185 46 179Q53 177 64 174Q48 170 52 164Q54 158 60 162L70 166Q65 159 69 145L78 120Q58 122 61 114L64 105Q53 111 52 102L60 89Q50 89 53 81Z"/>
-    </clipPath>
-    <clipPath id="site-cat-reveal-outline">
-      <path d="M60 108L86 78Q88 49 96 49Q105 48 119 66H174Q189 49 196 52Q205 54 204 82L227 116Q231 125 222 123L217 117L226 134Q229 144 220 141L211 130Q223 149 216 153L199 154L199 225Q198 238 185 233L170 224H121Q104 239 98 233Q94 232 95 221Q75 227 61 225Q53 224 56 217L59 214Q48 212 53 206Q56 201 66 205Q72 206 78 203L62 199Q55 195 62 192Q66 190 77 196Q72 189 76 175L86 150Q66 151 68 145L72 133Q59 137 61 128L66 119Q55 116 60 108Z"/>
-    </clipPath>
-  </defs>
-  <g class="site-cat-frame site-cat-frame-sweating">
-    <image width="230" height="234" href="{{ '/assets/img/site-cat-yuexin.png' | relative_url }}"
-      transform="translate(2 17) scale(.57)" clip-path="url(#site-cat-sweating-outline)"/>
-  </g>
-  <g class="site-cat-frame site-cat-frame-reveal">
-    <image width="240" height="258" href="{{ '/assets/img/site-cat-yuexin-reveal.png' | relative_url }}"
-      transform="translate(-2 0) scale(.57)" clip-path="url(#site-cat-reveal-outline)"/>
-  </g>
-</svg>
+<picture class="site-cat" aria-hidden="true">
+  <source media="(prefers-reduced-motion: reduce)" srcset="{{ '/assets/img/site-cat-yuexin-still.png' | relative_url }}">
+  <img src="{{ '/assets/img/site-cat-yuexin-wipe.gif' | relative_url }}" alt="" width="240" height="240">
+</picture>
 <button class="cat-back-to-top" type="button" data-cat-top aria-label="Back to top" title="Back to top" hidden>
   <svg viewBox="0 0 40 40" width="27" height="27" fill="currentColor" aria-hidden="true" focusable="false">
     <ellipse cx="8" cy="17" rx="3" ry="4" transform="rotate(-25 8 17)"/>
